@@ -1,0 +1,192 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(120deg, #f5f8fc 0%, #e3e8ee 100%);
+  color: #223046;
+}
+
+/* Main department container */
+.departments-container {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(33, 150, 243, 0.08);
+  margin: 3rem auto 2rem auto;
+  width: 90%;
+  max-width: 900px;
+  padding: 2.5rem 2rem;
+  border-left: 6px solid #2a63de;
+  transition: box-shadow 0.3s ease;
+}
+
+/* Title styling */
+.departments-title {
+  font-size: 2rem;
+  color: #174ea6;
+  margin-bottom: 18px;
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: 1px;
+  background: #f5f8fc;
+  border-radius: 8px;
+  padding: 10px 0;
+  box-shadow: 0 2px 8px rgba(25, 118, 210, 0.06);
+}
+
+/* Description */
+.departments-description {
+  font-size: 1.13rem;
+  color: #4b5c6b;
+  text-align: center;
+  margin-bottom: 32px;
+  background: #ffffff;
+  display: inline-block;
+  padding: 10px 26px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(33, 150, 243, 0.05);
+  font-weight: 500;
+}
+
+.delete-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  max-width: 600px;
+}
+
+.delete-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f4f9ff;
+  padding: 12px 20px;
+  margin: 12px 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(25, 118, 210, 0.08);
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: #174ea6;
+  transition: transform 0.2s ease;
+}
+
+.delete-list li:hover {
+  transform: scale(1.02);
+  background: #eaf4ff;
+}
+
+/* Numbered label */
+.department-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Delete button (smaller and cleaner) */
+.delete-button {
+  background: #174ea6;
+  color: #fff;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(229, 57, 53, 0.2);
+  transition: background 0.3s, transform 0.2s;
+  width: 300px;
+  height: 50px;
+}
+
+.delete-button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #d32f2f 60%, #ff7043 100%);
+}
+
+
+/* Action button container */
+.action-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+/* Common button styling */
+.action-btn {
+  padding: 10px 14px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: center;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 8px rgba(33, 150, 243, 0.1);
+  transition: background 0.3s, transform 0.22s, box-shadow 0.22s;
+
+  min-width: 80px;
+}
+
+/* Individual button colors */
+.view-btn {
+  background: linear-gradient(90deg, #1976d2 60%, #42a5f5 100%);
+  color: #fff;
+}
+
+.update-btn {
+  background: linear-gradient(90deg, #fb8c00 60%, #ffd180 100%);
+  color: #fff;
+}
+
+.delete-btn {
+  background: linear-gradient(90deg, #e53935 60%, #ff867c 100%);
+  color: #fff;
+  width: 40px;
+}
+
+/* Hover effects */
+.action-btn:hover {
+  transform: translateY(-2px) scale(1.03);
+  opacity: 0.96;
+  box-shadow: 0 6px 18px rgba(25, 118, 210, 0.15);
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .departments-container {
+    width: 95vw;
+    padding: 1.2rem 1rem;
+    border-left-width: 4px;
+    border-radius: 10px;
+  }
+
+  .departments-title {
+    font-size: 1.3rem;
+    padding: 8px 0;
+    margin-bottom: 12px;
+  }
+
+  .departments-description {
+    font-size: 1rem;
+    padding: 8px 12px;
+    margin-bottom: 20px;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+  }
+
+  .action-btn {
+    font-size: 1rem;
+    padding: 10px 14px;
+    width: auto;
+    min-width: 40px;
+  }
+}

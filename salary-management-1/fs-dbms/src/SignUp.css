@@ -1,0 +1,114 @@
+/* General styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  animation: backgroundShift 20s infinite;
+  background: linear-gradient(270deg, #f5f7fa, #cceeff, #e6ccff, #ffd6e0);
+  background-size: 800% 800%;
+}
+
+/* Background animation */
+@keyframes backgroundShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.sign-up-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Sign-up box with animated color */
+.sign-up-box {
+  animation: signUpColorChange 15s infinite;
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+  width: 100%;
+  max-width: 400px;
+  transition: background-color 1s ease-in-out;
+}
+
+/* Sign-up box background animation */
+@keyframes signUpColorChange {
+  0%   { background-color: #ffffff; }
+  25%  { background-color: #fef3c7; } /* light yellow */
+  50%  { background-color: #e0f2fe; } /* light blue */
+  75%  { background-color: #fce7f3; } /* light pink */
+  100% { background-color: #ffffff; }
+}
+
+h2 {
+  text-align: center;
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.input-container {
+  margin-bottom: 20px;
+}
+
+.input-container label {
+  display: block;
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+.input-container input {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.input-container input:focus {
+  border-color: #3e92cc;
+  outline: none;
+}
+
+.error-message {
+  color: #ff4d4d;
+  font-size: 14px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #3e92cc;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #2f7d9c;
+}
+
+p {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+p a {
+  color: #3e92cc;
+  text-decoration: none;
+}
+
+p a:hover {
+  text-decoration: underline;
+}
